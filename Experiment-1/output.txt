@@ -1,0 +1,163 @@
+Microsoft Windows [Version 10.0.26300.10248]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2401:4900:92c1:1472:8c92:704b:91fe:86cb
+   Temporary IPv6 Address. . . . . . : 2401:4900:92c1:1472:cc9b:abbe:8da:573c
+   Link-local IPv6 Address . . . . . : fe80::f4f1:e0e7:3efd:80b4%3
+   IPv4 Address. . . . . . . . . . . : 10.222.89.3
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::2812:3eff:feaf:d3c%3
+                                       10.222.89.37
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-09RNJ1HP
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-C2-33-0A-1C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 62-FF-9E-B9-A7-A6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 66-FF-9E-B9-A7-A6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 60-FF-9E-B9-A7-A6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:92c1:1472:8c92:704b:91fe:86cb(Preferred)
+   Temporary IPv6 Address. . . . . . : 2401:4900:92c1:1472:cc9b:abbe:8da:573c(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::f4f1:e0e7:3efd:80b4%3(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.222.89.3(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 10:30:55
+   Lease Expires . . . . . . . . . . : 18 December 2026 11:30:54
+   Default Gateway . . . . . . . . . : fe80::2812:3eff:feaf:d3c%3
+                                       10.222.89.37
+   DHCP Server . . . . . . . . . . . : 10.222.89.37
+   DHCPv6 IAID . . . . . . . . . . . : 56688542
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-DD-1A-45-60-FF-9E-B9-A7-A6
+   DNS Servers . . . . . . . . . . . : 10.222.89.37
+                                       2401:4900:92c1:1472::c3
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 125.17.121.209: Destination net unreachable.
+Reply from 125.17.121.209: Destination net unreachable.
+Reply from 125.17.121.209: Destination net unreachable.
+Reply from 125.17.121.209: Destination net unreachable.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=97ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=127ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=75ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=103ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 75ms, Maximum = 127ms, Average = 100ms
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>nslookup google.com
+Server:  UnKnown
+Address:  10.222.89.37
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:82f::200e
+          142.251.220.110
+
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>tracert google.com
+
+Tracing route to google.com [2404:6800:4007:82f::200e]
+over a maximum of 30 hops:
+
+  1   266 ms   120 ms   408 ms  2401:4900:92c1:1472::c3
+  2   393 ms   102 ms   239 ms  2401:4900:1:a809::3
+  3   175 ms   104 ms   204 ms  2401:4900:1:a882::4
+  4   227 ms   103 ms   204 ms  2401:4900:1:a883::1
+  5     *        *        *     Request timed out.
+  6   174 ms   309 ms   303 ms  2404:a800:3a00:2::2d
+  7   318 ms   305 ms   234 ms  2404:a800::92
+  8   138 ms   316 ms   301 ms  pnmaaa-be-in-x0e.1e100.net [2404:6800:4007:82f::200e]
+
+Trace complete.
+
+C:\Users\G.Abhinand\OneDrive\Desktop\CN LAB>getmac
+
+Physical Address    Transport Name                                          
+=================== ==========================================================
+60-FF-9E-B9-A7-A6   \Device\Tcpip_{133E1856-FADF-4088-9FBC-5E83FE02FF89}    
+00-FF-C2-33-0A-1C   Media disconnected                                      
